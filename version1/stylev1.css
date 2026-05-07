@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Poiret+One&display=swap');
+
+body {
+    /* do not change backgroundcolor for effective contrast */
+    color: #dbe8df;
+    background-color: #103D21;
+    font-family: "Poiret One", sans-serif;
+}
+
+/* font for regular text p */
+.poiret-one-regular {
+    /* font-family: "Poiret One", sans-serif; */
+    font-style: normal;
+    margin: 0 1.5em;
+}
+
+a {
+    /* do not change color */
+    color: #92FC9E;
+    text-decoration: underline;     
+    font-weight: bold;                                                       
+}
+
+a:hover {
+    background-color: #a1ae9e;
+    /* do not change color for accesebility */
+    color: #251491;
+    font-weight: bold;
+    text-decoration: underline;
+    text-decoration-color: rgb(116, 202, 123);
+}
+
+.nav-a {
+    text-decoration: none;
+    
+}
+
+header {
+    width: 90%;
+}
+
+#hero-image {
+    margin-top: 1em;
+    width: 60vh;
+    object-fit: cover;
+    border-radius: 5%;
+}
+
+#fig-about {
+    width: 50%;
+    height: auto;
+    position: relative;
+    left: 15vh;
+    bottom: 40vh;
+    top: 10vh;
+    
+}
+
+#img-about {
+    width: 60%;
+    height: auto;
+    object-fit: fill;
+    border-radius: 5%;
+}
+
+figcaption {
+    padding: 1vh;
+}
+
+span {
+    background-color: #251491;
+}
+
+/* heading class */
+.cool-title {
+    /* google font for h1 */
+    font-family: "Black Ops One", system-ui;
+    /* changes font size */
+    font-size: 4em;
+    /* creates over and under lines */
+    /* text-decoration-line: underline overline; */
+    color: #a1ae9e;
+}
+
+nav {
+    
+    background-color: #251491;
+    border-radius: 1em;
+    padding: 1em;
+}
+
+#wrapper {
+    position: absolute;
+    right: 6vh;
+    left: 6vh;
+    height: 30vh;
+}
+
+#wrapper-index {
+    padding: 0 2em;
+    position: relative;
+    top: 3vh;
+    height: 30vh;
+}

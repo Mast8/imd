@@ -1,0 +1,255 @@
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Poiret+One&display=swap');
+
+/* second version of fonts */
+@import url('https://fonts.googleapis.com/css2?family=Baumans&family=Germania+One&display=swap');
+
+
+/* main colors */
+:root {
+    --text-color:  #F0F3BD;
+    --main-color:  #1A5E63;
+    --third-color:  #00BFB2;
+    --second-color:  #251491;
+    --last-color: #028090;
+}
+
+body {
+    /* do not change background color for effective contrast */
+    color: var(--text-color);
+    background-color: var(--main-color);
+    /* body font  */
+    font-family: "Baumans", system-ui;
+    /* clamp for size of text */
+    font-size: clamp(10px, 3vw, 20px);
+    margin: 0.5em 0.2em;
+}
+
+
+/* links font and color */
+a {
+    /* title font */
+    font-family: "Germania One", system-ui;
+    /* do not change color for lighthouse*/
+    color: var(--text-color);
+    text-decoration: underline;
+    font-size: 1.2em;     
+    border-radius: 0.5em;      
+}
+
+/* hover effects */
+a:hover {
+    background-color: #a1ae9e;
+    /* do not change color for accessibility */
+    color: var(--second-color);
+    text-decoration: underline;
+    transition: 1.2s;
+}
+
+/* links in nav */
+.nav-a {
+    /* removes underline in a element in nav */
+    text-decoration: none;
+    padding: 0.8em;
+    /* bolds text */
+    font-weight: bold; 
+}
+
+/* hiddes nav */
+#dropdown{
+    display: none;
+    flex-direction: column; 
+}
+
+/* flex and column direction, centers links  */
+#drawer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    transition-duration: 1s;
+}
+
+/* svg size */
+#burger{
+    height: 2em;
+    width: 2em;
+}
+
+/* opens a div menu covering most of the screen */
+.open{
+    height: 82vh;
+    padding: 1em;
+}
+
+/* hides nav */
+.closed{
+    overflow: hidden;
+    height: 0em;
+    padding: 0em;
+}
+
+/* header dashed line on bottom */
+header {
+    border-bottom: #00BFB2 0.5em dashed;
+    transition: 3s;
+}
+
+/* hover effect on header to solid line */
+header:hover {
+    border-bottom: #00BFB2 0.5em solid;
+}
+
+.hero {
+    margin: 0 25%;
+}
+
+/* main image */
+#hero-image {
+    margin-top: 1em;
+    width: 93%;
+    object-fit: cover;
+    /* border for animation */
+    border: 0.8em solid transparent; 
+    /* time for border color, scale and border radius changes */
+    transition: border-color 0.3s, scale 0.3s, border-radius 0.3s;
+}
+
+/* hover animation for hero-image */
+#hero-image:hover {
+    /* Changes border color */
+    border-color: #149188;     
+    /* Smoothly rounds the corners */
+    border-radius: 0.8em;     
+     /* Slight zoom */
+    scale: 1.05;              
+}
+
+
+
+/* image about me position relative and static position */
+#fig-about {
+    
+    height: auto;
+    /* manual position of image */
+    position: relative;
+    left: 2vh;
+  
+    top: 5vh;
+    
+}
+
+/* centers caption for main figure */
+.main-figc {
+    text-align: center;
+}
+
+/* image width and round corners */
+#img-about {
+    width: 50%;
+    height: auto;
+    object-fit: fill;
+    border-radius: 5%;
+    transition: 2s;
+}
+
+#img-about:hover {
+    translate: 5vw 0vw;
+    scale: 0.5;
+}
+
+/* span for captions */
+figcaption {
+    margin-bottom: 2vh;
+   
+}
+
+/* adds background color for span */
+span {
+    padding: 0.2em;
+    background-color: var(--second-color);
+    transition: 0.5s;
+}
+
+/* effect for hover span */
+span:hover{
+    /* adds line in text */
+    text-decoration: line-through;
+    /* bolds text */
+    font-weight: bold;
+}
+
+
+/* heading class */
+.cool-title {
+    /* google font for h1 */
+    font-family: "Germania One", system-ui;
+    /* changes font size */
+    font-size: 3em;
+    text-align: center;
+}
+
+/* nav bar */
+nav {
+    background-color: #149188;
+    /* rounds corners */
+    border-radius: 1em;
+    padding: 1em;
+    text-align: center;
+}
+
+/* absolute for main div */
+#wrapper {
+    /* manual position for main div */
+    position: absolute;
+    right: 6vh;
+    left: 6vh;
+    height: 30vh;
+}
+
+/* relative for main div in index */
+#wrapper-index {
+    padding: 0 2em;
+    position: relative;
+    top: 3vh;
+    height: 30vh;
+}
+
+/* svg hamburger stroke color */
+#burger {
+    stroke: var(--text-color);
+}
+
+/* hamburger svg hover effect changes color and cursor */
+#burger:hover {
+    stroke: var(--second-color);
+    cursor: pointer;
+}
+
+/* rotates svg 90 degrees*/
+.rotate {
+    rotate: 90deg;
+}
+
+/* media for smaller screens */
+@media only screen and (max-width: 480px) {
+    /* hides fullsize nav */
+    #fullsize{
+        display: none;
+    }
+
+    /* aligns links */
+    #menu {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        
+    } 
+
+    /* flex and center dropdown nav */
+    #dropdown{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+}

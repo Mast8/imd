@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- tab title -->
+        <title>Ronald's web</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+
+    <body>
+        <!-- main nav in bigger screen -->
+        <nav id="fullsize" >
+            <!-- liks to other pages -->
+            <a class="nav-a" href="version1/indexv1.html">Version 1.0</a>
+            <a class="nav-a" href="aboutme.html">About me</a>
+            <a class="nav-a" href="odnc/odnc.html">ODNC</a>
+        </nav>
+
+        <!-- nav to display when screen is small -->
+        <nav id="dropdown" >
+
+            <!-- svg hamburger  -->
+            <svg id="burger" viewBox="0 0 24 24"xmlns="http://www.w3.org/2000/svg">
+                <!-- svg hamburger lines -->
+                <path d="M4 18L20 18"  stroke-width="2" stroke-linecap="round"/>r
+                <path d="M4 12L20 12"  stroke-width="2" stroke-linecap="round"/>
+                <path d="M4 6L20 6" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+
+            <!-- div with class closed/open when clicked -->
+            <div id="menu" class="closed" >
+                <a class="nav-a" href="version1/indexv1.html">Version 1.0</a>
+                <a class="nav-a" href="aboutme.html">About me</a>
+                <a class="nav-a" href="odnc/odnc.html">ODNC</a>
+            </div>
+        </nav>
+    
+    <!-- section for index -->
+    <section>
+        <!-- main div -->
+        <div id="wrapper-index">
+            <!-- main heading -->
+            <header><h1 class="cool-title">Welcome to my site</h1></header>
+
+            <!-- main content for easy access -->
+            <main>
+                    <p>
+                        In this site you will find some projects that have interesting CSS and animations. 
+                        for example a first version to compare with this one, and an attempt to make a Googie style page.
+                    </p>
+
+                    <!-- figure and image -->
+                     <figure class="hero">
+                        <img id="hero-image" src="./assets/wolf.jpg" alt="A close-up, front-facing portrait of a gray wolf
+                        (Canis lupus) looking directly into the camera. The wolf has thick, multi-toned 
+                        fur in shades of brown, gray, and cream, with light dusting of snow clinging to 
+                        its muzzle and forehead. Its striking amber-colored eyes are the focal point, set 
+                        against a softly blurred, neutral-toned forest background.">
+                        <!-- figcaption -->
+                        <figcaption class="main-figc">Gray Wolf</figcaption>
+                     </figure>
+                    
+            
+            
+            </main>
+        </div> 
+    </section>
+
+    <!-- js file path -->
+    <script src="script.js" ></script>
+    </body>
+</html>

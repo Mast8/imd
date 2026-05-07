@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- tab title about me -->
+    <title>About Me</title>
+
+    <!-- link to css file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- main nav for bigger screen -->
+    <nav id="fullsize" >
+        <!-- links to home  -->
+        <a class="nav-a" href="index.html">Home</a>
+        
+    </nav>
+
+    <!-- secong nav for smaller screens-->
+    <nav id="dropdown" >
+        <!-- hamburger svg -->
+        <svg id="burger" viewBox="0 0 24 24"xmlns="http://www.w3.org/2000/svg">
+            <!-- lines of hamburger -->
+            <path d="M4 18L20 18"  stroke-width="2" stroke-linecap="round"/>r
+            <path d="M4 12L20 12"  stroke-width="2" stroke-linecap="round"/>
+            <path d="M4 6L20 6" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+
+        <!-- nav to display when screen is small and svg is clicked-->
+        <div id="menu" class="closed" >
+            <!-- links to other pages -->
+            <a class="nav-a" href="index.html">Home</a>
+            
+        </div>
+    </nav>
+
+    <!-- section about me -->
+    <section>
+        <!-- main div wrapper-->
+        <div id="wrapper">
+        <main>
+            <!-- special title -->
+            <header><h1 class="cool-title">About me</h1></header>
+
+            <!-- main paragraph with links and a few spans -->
+            <p ><span>Hi</span> this section is about me, my prefered name is <span>Ronald</span>. <br>
+                I like to write code in my free time.  
+                I currently study in <a href="https://www.ccri.edu/" target="_blank">CCRI</a> where I enjoy the daily challenges and the constant opportunity to learn. <br>
+                One of my favorite platforms is <a href="https://github.com/" target="_blank">GitHub</a>. It is cool and
+                I like how it shows the projects and activity a user has over the years.
+                <br> What I like about being a student is that there are many challenges and learning almost everyday.<br>
+                Also this <a href="https://webflow.com/blog/web-design-portfolios" target="_blank">site</a> 
+                has good examples and <span>functionalities</span> that I would like to implement.    
+            </p> 
+        </main>
+        
+            <!-- figure, image, and caption  for personal image-->
+            <figure id="fig-about">
+                <!-- image tag and filepath for image -->
+                <img id="img-about" src="assets/me.jpg" alt="One person's reflection in glass with the sky and mirrors on the view.">
+                <figcaption>This is me.</figcaption>
+            </figure>
+        </div>
+
+    </section>
+    <!-- link to js file path -->
+    <script src="script.js" ></script>
+</body>
+</html>

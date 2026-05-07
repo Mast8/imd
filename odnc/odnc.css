@@ -1,0 +1,357 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bungee+Inline&family=Stint+Ultra+Expanded&display=swap');
+
+
+/* 
+    main color variables
+*/
+:root {
+    --title-color: #030303;
+    --primary-color: #1E93AB;
+    --text-color: #6f7573;
+    --secondary-color: #F3F2EC;
+    --background-color: #DCDCDC;
+    --neon-color: #FF5C00;
+
+    --gold-color: #EBC03F;
+    --size-image: 40%;
+    --size-arc: 15em;
+}
+
+/* Like I said in your odnc.html file, I don't think Audiowide or Quantico are the right typeface for Googie.
+Both are very contemporary geometeric sans-serifs, and I think you need something that looks a bit older.
+Maybe even some slab serifs. */
+
+/* body with clamp function for text size*/
+body{
+    font-size: clamp(10px, 3vw, 20px);
+    padding: 0 4em;
+}
+
+h1 {
+    /* font for title bungee */
+    font-family: "Bungee Inline", sans-serif;
+    /* centers text */
+    text-align: center;
+    color: var(--title-color);
+}
+
+/* nav  */
+nav{
+    /* font for nav */
+    font-family: "Bungee Inline", sans-serif;
+    padding: 1em 1.25em;
+    background-color: #1E93AB;
+    text-align: center;
+    margin-bottom: 2em;
+    /* rouns corners */
+    border-radius: 2.5em 2.5em 1em 1em;
+}
+
+/* nav links  */
+nav a, nav span {
+    /* padding: 0 1.2em; */
+    font-size: 1.2em;
+    margin: 0 1em;
+    color: var(--title-color);
+}
+
+/* hover effect */
+a:hover {
+    transition: 0.5s;
+    color: var(--neon-color);
+}
+
+/* font for p and captions */
+p, figcaption {
+    font-family: "Stint Ultra Expanded", serif;
+}
+
+/* text style italic and bold for figcaption */
+figcaption {
+    font-weight: bold;
+    font-style: italic;
+}
+
+.figCapCenter {
+    text-align: center;
+}
+
+.googie {
+    text-align: left; 
+}
+/* main content  */
+.content {
+    /* background of whole page */
+    background-color: var(--background-color);
+    padding: 2em;
+    /* rounds corners */
+    border-radius: 4em 4em 0 0;
+}
+
+/* grid columns */
+.div-grid {
+    display: grid;
+    /* 3 columns and the second is 2 times bigger than the others */
+    grid-template-columns: 1fr 2fr 1fr;
+    justify-content: center;
+    padding: 0.5em;
+    grid-gap: 1em;
+}
+
+.art-img {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.images {
+    display: flex;
+    margin: 0.2em;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+.image {
+    width: calc(var(--size-arc) - 2em);
+    height: auto;
+    border-radius: 50%;
+    border: 0.2em solid var(--neon-color);
+    /* Name | Duration | Timing | Iteration */
+    animation: change-color-anim 10s linear infinite;
+}
+/* animation changes colors */
+@keyframes change-color-anim {
+    0%   { border: 0.3em solid  var(--neon-color) }
+    100%  { border: 0.3em solid  var(--primary-color) }
+}
+
+.image-container {
+
+    text-align: center;
+    /* display: grid;
+    justify-items: center; */
+}
+
+.image-container p{
+    text-align: left;
+}
+/* arches  */
+.arche, .arche2 {
+    height: var(--size-arc);
+    /* width: calc(var(--size-arc) / 1.1); */
+    border: 0.7em solid var(--neon-color);
+    border-bottom: none;
+
+    border-radius: 15em 15em 0 0;
+}
+
+.arche2 {
+    height: calc( var(--size-arc) - 1.45em);
+    border: 0.7em solid var(--primary-color);
+    border-bottom: none;
+    translate: 0 2vh;
+}
+
+/* images for images.html */
+.image-i {
+    width: 80%;
+    height: auto;
+    border: 0.2em solid var(--neon-color);
+    border-radius: 2rem 1rem;
+    margin-bottom: 1em;
+    animation: change-color-anim 10s linear infinite;
+}
+  
+ /* star anination */
+.star{
+    stroke: var(--primary-color);
+    animation-name: star;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+
+}
+
+
+@keyframes star {
+    0%, 100% {
+        translate: 0 0;
+        transform: scale(0.5) rotate(45deg);
+        opacity: 0.1;
+        fill: transparent; 
+    }
+    50% {
+        translate: 50vw 0;
+        transform: scale(1.2) rotate(180deg);
+        fill: var(--neon-color);
+        opacity: 1;
+    }
+}
+
+.star1 {
+    stroke: var(--primary-color);
+    animation-name: star1;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes star1 {
+    0%, 100% {
+        translate: 25vw 0;
+        transform: scale(0.5) rotate(45deg);
+        opacity: 0.1;
+    }
+    50% {
+        translate: 0 0;
+        transform: scale(1.2) rotate(-90deg);
+        fill: var(--neon-color);
+        opacity: 1;
+    }
+}
+
+.star-img {
+    stroke: var(--primary-color);
+    animation-name: star-img;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes star-img {
+    0%, 100% {
+        stroke: var(--neon-color);
+        fill: var(--primary-color);
+        transform: scale(2) rotate(90deg);
+        opacity: 1;
+    }
+    50% {
+        translate: 0 0;
+        transform: scale(1) rotate(180deg);
+        
+        opacity: 0.2;
+    }
+}
+.svg {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 2em;
+}
+
+
+/* svg animation */
+.svg-arch {
+    animation-name: svg;
+    animation-duration: 2s;
+    /* animation-timing-function: 3; */
+    animation-iteration-count: infinite;
+    stroke: var(--neon-color);
+}
+
+/* frames for svg */
+@keyframes svg {
+    0%{
+        transform: scale(0.5) rotate(45deg);
+        fill: #1E93AB;
+        opacity: 0.1;
+    }
+    50% {
+        fill: var(--gold-color);
+        transform: scale(0.1);      
+    } 
+    100% {
+        fill: var(--neon-color);
+        opacity: 1;
+    }
+}
+
+/* animation googie in circle and change positions  */
+
+.circles {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+/* GOOGIE circles  */
+.letter {
+    font-family: "Bungee Inline", sans-serif;
+
+    padding: 2em;
+    border-radius: 50%;
+    background-color: var(--primary-color);
+    display: flex;
+    width: 6%;
+    align-items: center;
+    justify-content: center;
+    /* keeps ratio of width and heght */
+    aspect-ratio: 1 / 1; 
+}
+/* hover effect for letters GOOGIE */
+.circles:hover {
+    color: var(--neon-color);
+    
+    
+}
+
+/* letter complete translation animation */
+.circles:hover .move{
+    translate: 0 12vh;
+    transform: rotate(20vh);
+    border-radius: 5%;
+    transition-duration: 3s;
+    background-color: var(--background-color);
+    
+}
+
+/* letters half translation animation */
+.circles:hover .upper{
+    translate: 0 8vh;
+    transform: rotate(20vh);
+    border-radius: 5%;
+    transition-duration: 3s;
+    background-color: var(--background-color);
+}
+
+/* most devices screens */
+@media only screen and (max-width:480px) {
+    body {
+        padding: 0 1.5em;
+    }
+    nav {
+        display: flex;
+        flex-direction: column;
+        padding: 0;
+    }
+
+    nav a {
+        padding: 0.5em 0;
+    }
+    .circles {
+        flex-direction: column;
+        align-items: center;
+    }
+    .letter {
+        width: 27%;
+        /* margin-bottom: 0.5em; */
+    }
+    .circles:hover .move{
+        translate: 3vh 8vh;
+        transform: rotate(20vh);
+        border-radius: 5%;
+        transition-duration: 3s;
+        background-color: var(--background-color);
+    }
+}
+
+/* responsive for screens smaller than 777 */
+@media only screen and (max-width:777px) {
+    nav a {
+        padding: 0.2em 0.2em;
+        margin: 0;
+    }
+
+    .div-grid {
+        grid-template-columns: 1fr;
+    }
+    .image {
+        margin-bottom: 0.5em;
+    }
+}
