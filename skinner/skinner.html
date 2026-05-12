@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Defuser</title>
+
+    <!-- favicon image-->
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    <!-- css file link -->
+    <link rel="stylesheet" href="skinner.css">
+</head>
+<body>
+    
+    <div id="main">
+        <main>
+
+        <!-- main title -->
+        <h1 id="msg">Choose the <span>wire</span> carefully!</h1>
+
+        <!-- game button option -->
+        <div class="buttons">
+            <!-- button to play  -->
+            <button id="start">Start</button>
+        </div>
+        
+        <!-- counter cables and tnt main element-->
+        <div class="device">
+            <!-- counter text in 30 seconds -->
+            <div id="counter">00:30</div>
+
+            <!-- svg for wires red, blue, green and orange-->
+            <svg viewBox="0 0 320 200">
+                <path id="wire-red" class="wire" d="M 65 145 C -20 50, 120 10, 144 129" />
+                <path id="wire-blue" class="wire" d="M 100 130 C 90 20, 230 20, 220 130" />
+                <path id="wire-green" class="wire" d="M 120 130 C 150 -10, 310 50, 260 130" />
+                <path id="wire-yellow" class="wire" d="M 191 133 C 150 -10, 294 70, 260 165" />
+            </svg>
+            
+            <!-- 4 tnt cylinders and 2 straps-->
+            <div class="cylinder-bundle">
+                <div class="strap top"></div>
+                <div class="cylinder"></div>
+                <div class="cylinder"></div>
+                <div class="cylinder"></div>
+                <div class="cylinder"></div>
+                <div class="strap bot"></div>
+            </div>
+        </div>
+        <div class="buttons">
+            <!-- button to playagain  -->
+            <button id="playgain">Play again</button>
+        </div>
+        <!-- hint text -->
+        <h2 id="hint"></h2>
+        </main>
+    </div>
+
+    <!-- javascript file -->
+    <script src="skinner.js"></script>
+</body>
+</html>
+
+<!-- fix jump o -->

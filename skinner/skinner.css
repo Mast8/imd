@@ -1,0 +1,240 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Stalinist+One&display=swap');
+
+/* main colors */
+:root {
+    --primary-color: #DB4C40;
+    --secondary-color: #89BD9E;
+    --text-color: #8B1E3F;
+
+    --back-color: #3C153B ;
+    --white: #FFF6F6;
+    --orange:  #e97e54;
+    --green: #1fb71f;
+    --blue: #3498db;
+}
+
+/* main screen */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 80%;
+    display: flex;
+    /* centers horizontally */
+    justify-content: center; 
+    /* centers vertically */
+    align-items: center;     
+    /* hint font family */
+    font-family: 'Courier New', Courier, monospace; 
+}
+
+#main {
+    /* center text */
+    text-align: center;
+    display: flex;
+    /* flex column */
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    /* keeps game from getting too wide on desktop */
+    max-width: 40em; 
+}
+
+/* main bomb interface */
+.device {
+    position: relative;
+    width: 20em;
+    height: 28em;
+    margin: 1.2em auto;
+    /* light backing to see the area */
+    background: rgba(0,0,0,0.05); 
+    border-radius: 0.5em;
+}
+
+/* main title style */
+h1 {
+    margin-top: 2em;
+    font-family: orbitron, sans-serif;
+    color: var(--text-color);
+}
+
+/* counter timer  */
+#counter {
+    background-color: black;
+    color: var(--primary-color);
+    /* special font for numbers */
+    font-family: "Stalinist One", sans-serif;
+    /* static with so it does not change size */
+    width: 5.2em;
+    padding: 0.2em 0.4em;
+   
+    border-radius: 0.2em;
+    border: 0.2em solid #646161;
+    
+    /* manual position */
+    position: absolute;
+    top: 1em;     
+    /* move to horizontal center */  
+    left: 10%;       
+    
+    /* on top of all elements*/
+    z-index: 20;     
+    font-size: 2.5rem;
+}
+
+/* hint colors */
+.red {
+    color: #da8383 ;
+}
+
+.green {
+    color: var(--green) ;
+}
+
+.blue {
+    color: var(--blue);
+}
+
+.yellow {
+    color: #d3d32e;
+}
+
+/* wires colors */
+#wire-red {
+    stroke: var(--primary-color);
+}
+
+#wire-blue, .blue {
+    stroke: var(--blue);
+}
+
+#wire-green {
+    stroke: var(--green);
+}
+
+#wire-yellow {
+    stroke: #d3d32e;
+}
+
+/* text color for explosion */
+.explode {
+    color: #bf9c9c;
+}
+
+/* text color when defused */
+.defuse {
+    color: green;
+}
+
+/* center resolution text */
+#msg {
+    text-align: center;
+}
+
+/* button div */
+.buttons {
+    display: flex;
+    justify-content: center;
+}
+
+/* button style font, colors, round corners*/
+button {
+    padding: 0.8em 1.5em;
+    border-radius: 0.5em;
+    font-weight: bold;
+    color: white;
+    background-color: var(--primary-color);
+    cursor: pointer;
+    font-family: orbitron, sans-serif;
+    height: 3em;
+}
+
+/* hover effect switches colors for button */
+button:hover {
+    background-color: white;
+    color: var(--primary-color);
+    transform: 3s;
+}
+
+/* styling the wires to be visible */
+.wire {
+    /* leaves only a line */
+    fill: none;
+    stroke-width: 8;
+    cursor: pointer;
+    transition: opacity 0.3s;
+    /* round aspect for the cable connection */
+    stroke-linecap: round;
+    /* add plier image over wire and move its position no be near the cursor */
+    cursor: url('assets/plier.png') 10 10, auto;
+}
+
+/* makes wire thicker, brighter and with shadow when hover */
+.wire:hover { 
+    stroke-width: 11; 
+    filter: brightness(1.5) drop-shadow(0 0 1em white); 
+}
+
+/* moves so wires touch the tnts */
+svg {
+    position: absolute;
+    top: 7.5em; 
+    left: 0;
+    z-index: 2;
+}
+
+/* cylinder structure */
+.cylinder-bundle {
+    position: absolute;
+    /* positions tnt at the bottom of the device */
+    bottom: 1em; 
+    left: 50%;
+    /* centers the bundle */
+    transform: translateX(-50%); 
+    display: flex;
+    justify-content: center; 
+    /* adds gap between cylinders */
+    gap: 0.4em;
+    /* place cylinders behind the wires */
+    z-index: 1; 
+    width: 100%; 
+}
+
+/* only cylinders tnt shape, position and colors */
+.cylinder {
+    width: 2.4em;
+    height: 11.6em;
+    background: #b22222; 
+    /* rounds corners */
+    border-radius: 0.3em;
+    /* margin line */
+    border: 0.2em solid #800000;
+    /* shadow for tnt */
+    box-shadow: inset -0.5em 0 1em rgba(0,0,0,0.3);
+}
+
+/* black straps for tnt  */
+.strap { 
+    position: absolute; 
+    /* manual size */
+    width: 13em; 
+    height: 2em; 
+    background: #111; 
+    /* places straps in the middle */
+    left: 17.3%; 
+    /* positon over the tnt */
+    z-index: 10; 
+    border-radius: 5%; 
+    /* shadows effect */
+    box-shadow: 0 0.5em 0.5em rgba(0,0,0,0.8);
+    /* border margin */
+    border: 0.15em solid #333;
+}
+
+/* strap up and down positions */
+.strap.top { 
+    top: 2em; 
+}
+
+.strap.bot { 
+    bottom: 2em; 
+}

@@ -160,7 +160,7 @@ header:hover {
 /* span for captions */
 figcaption {
     margin-bottom: 2vh;
-   
+    padding: 2em 0;
 }
 
 /* adds background color for span */
